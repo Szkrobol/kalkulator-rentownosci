@@ -1,0 +1,70 @@
+{
+  "rok": 2026,
+  "data": "2026-01-01",
+  "aktualizacja": "2026-12-11",
+  "waluta": "PLN",
+  "podatki": {
+    "skala": { "stawkaNiska": 12, "stawkaWysoka": 32, "prog": 120000, "kwotaWolna": 30000 },
+    "liniowy": { "stawka": 19 },
+    "ryczalt": { "stawki": [12, 15], "odliczenieZdrowotnej": 50 }
+  },
+  "zdrowotna": {
+    "procent": 9,
+    "ryczaltMiesiecznie": 498.35,
+    "pewnosc": "srednia",
+    "uwaga": "Ryczałt: składka zależy od rocznego przychodu (60% / 100% / 160% / 300% przeciętnego wynagrodzenia). 498,35 zł to najniższy przedział — wpisz swoją kwotę z PUE ZUS."
+  },
+  "zus": {
+    "podstawaMin": 1441.8,
+    "podstawaMax": 5652,
+    "spoleczneMin": 456.18,
+    "spolecznePelne": 1926.76,
+    "skladnikiPelne": {
+      "emerytalna": 1103.27,
+      "rentowa": 452.16,
+      "chorobowa": 138.47,
+      "wypadkowa": 94.39,
+      "funduszPracy": 56.52,
+      "funduszSolidarnosciowy": 81.95
+    },
+    "pewnosc": "srednia",
+    "uwaga": "Pełny ZUS (bez ulg) dla podstawy 5652 zł. Jeśli korzystasz z ulgi na start, preferencyjnego ZUS albo masz inny tytuł do ubezpieczenia, wpisz swoją kwotę."
+  },
+  "vat": { "stawkaPodstawowa": 23, "pewnosc": "wysoka" },
+  "placowa": {
+    "minimalneWynagrodzenie": 4806,
+    "minimalnaStawkaGodzinowa": 31.4
+  },
+  "zrodla": [
+    {
+      "temat": "PIT: skala 12%/32%, próg 120 000 zł, kwota wolna 30 000 zł",
+      "url": "https://www.podatki.gov.pl/pit/",
+      "opis": "Stawki ustawowe, niezmienne od 2022 r."
+    },
+    {
+      "temat": "Składka zdrowotna 9% od dochodu",
+      "url": "https://www.zus.pl/skladki/skladki-na-ubezpieczenie-zdrowotne",
+      "opis": "Podstawa dla skali i liniowego: dochód."
+    },
+    {
+      "temat": "Składka zdrowotna na ryczałcie — progi przychodowe",
+      "url": "https://www.pit.pl/aktualnosci/ustalanie-wysokosci-skladki-zdrowotnej-na-ryczalcie-ewidencjonowanym-instrukcje-zus-1006666",
+      "opis": "60% / 100% / 160% / 300% przeciętnego wynagrodzenia, zależnie od przychodu rocznego."
+    },
+    {
+      "temat": "Składki ZUS przedsiębiorców 2026 — podstawa 1441,80 zł do 5652 zł, pełny ZUS 1926,76 zł",
+      "url": "https://www.money.pl/podatki/malgorzata-samborska/skladki-i-podatki-w-2026-kto-zyska-a-kto-straci-wyliczenia-7246519976069312a.html",
+      "opis": "Wartość orientacyjna, opublikowana przed ogłoszeniem ostatecznych wskaźników."
+    },
+    {
+      "temat": "Minimalne wynagrodzenie 2026: 4806 zł brutto, 31,40 zł/h",
+      "url": "https://www.pit.pl/aktualnosci/rzad-oglosil-zmiany-w-placy-minimalnej-nowa-kwota-na-2026-rok-1011311",
+      "opis": "Rozporządzenie Rady Ministrów."
+    }
+  ],
+  "uwagi": [
+    "Stawki podatków i składek nie są wpisane w logikę aplikacji — pochodzą z tego pliku, razem z datą i źródłem.",
+    "Wyliczenie jest szacunkowe: nie uwzględnia kwoty wolnej (30 000 zł rozlicza się raz w roku), ulg, kosztów z amortyzacji ani zaliczek na podatek.",
+    "Przed wysłaniem oferty sprawdź aktualne stawki na podatki.gov.pl i zus.pl."
+  ]
+}
